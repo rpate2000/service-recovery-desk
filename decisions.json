@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "seed": 20261221,
+  "rows": 6000000,
+  "scenarios": [
+    {
+      "channel": "All",
+      "window_days": 3,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 3590959,
+          "eligible": 3470962,
+          "censored": 119997,
+          "repeats": 352140,
+          "rate_pct": 10.145314180910077
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 2409041,
+          "eligible": 2328184,
+          "censored": 80857,
+          "repeats": 201457,
+          "rate_pct": 8.652967291245021
+        }
+      ],
+      "gap_pp": 1.4923468896650558
+    },
+    {
+      "channel": "All",
+      "window_days": 7,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 3590959,
+          "eligible": 3310707,
+          "censored": 280252,
+          "repeats": 551005,
+          "rate_pct": 16.643121846783785
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 2409041,
+          "eligible": 2221414,
+          "censored": 187627,
+          "repeats": 315587,
+          "rate_pct": 14.20658193384934
+        }
+      ],
+      "gap_pp": 2.4365399129344443
+    },
+    {
+      "channel": "All",
+      "window_days": 14,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 3590959,
+          "eligible": 3031929,
+          "censored": 559030,
+          "repeats": 618094,
+          "rate_pct": 20.386163396306443
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 2409041,
+          "eligible": 2034935,
+          "censored": 374106,
+          "repeats": 354348,
+          "rate_pct": 17.413234329352044
+        }
+      ],
+      "gap_pp": 2.9729290669544
+    },
+    {
+      "channel": "Phone",
+      "window_days": 3,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1450703,
+          "eligible": 1402331,
+          "censored": 48372,
+          "repeats": 133424,
+          "rate_pct": 9.514444164751403
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 1248397,
+          "eligible": 1206493,
+          "censored": 41904,
+          "repeats": 102782,
+          "rate_pct": 8.51907139121404
+        }
+      ],
+      "gap_pp": 0.9953727735373636
+    },
+    {
+      "channel": "Phone",
+      "window_days": 7,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1450703,
+          "eligible": 1337701,
+          "censored": 113002,
+          "repeats": 208459,
+          "rate_pct": 15.583377750334343
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 1248397,
+          "eligible": 1151156,
+          "censored": 97241,
+          "repeats": 161366,
+          "rate_pct": 14.01773521573097
+        }
+      ],
+      "gap_pp": 1.5656425346033735
+    },
+    {
+      "channel": "Phone",
+      "window_days": 14,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1450703,
+          "eligible": 1224724,
+          "censored": 225979,
+          "repeats": 233720,
+          "rate_pct": 19.083483299094326
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 1248397,
+          "eligible": 1054561,
+          "censored": 193836,
+          "repeats": 181118,
+          "rate_pct": 17.174729579417406
+        }
+      ],
+      "gap_pp": 1.9087537196769198
+    },
+    {
+      "channel": "Chat",
+      "window_days": 3,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1835258,
+          "eligible": 1773848,
+          "censored": 61410,
+          "repeats": 194751,
+          "rate_pct": 10.979012857922438
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 565325,
+          "eligible": 546278,
+          "censored": 19047,
+          "repeats": 55283,
+          "rate_pct": 10.119938932192033
+        }
+      ],
+      "gap_pp": 0.8590739257304048
+    },
+    {
+      "channel": "Chat",
+      "window_days": 7,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1835258,
+          "eligible": 1691833,
+          "censored": 143425,
+          "repeats": 304749,
+          "rate_pct": 18.012948086483714
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 565325,
+          "eligible": 521195,
+          "censored": 44130,
+          "repeats": 86229,
+          "rate_pct": 16.544479513425877
+        }
+      ],
+      "gap_pp": 1.4684685730578373
+    },
+    {
+      "channel": "Chat",
+      "window_days": 14,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 1835258,
+          "eligible": 1549664,
+          "censored": 285594,
+          "repeats": 342107,
+          "rate_pct": 22.076204906353894
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 565325,
+          "eligible": 477380,
+          "censored": 87945,
+          "repeats": 96774,
+          "rate_pct": 20.271900791822027
+        }
+      ],
+      "gap_pp": 1.8043041145318668
+    },
+    {
+      "channel": "Email",
+      "window_days": 3,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 304998,
+          "eligible": 294783,
+          "censored": 10215,
+          "repeats": 23965,
+          "rate_pct": 8.129708972362721
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 595319,
+          "eligible": 575413,
+          "censored": 19906,
+          "repeats": 43392,
+          "rate_pct": 7.541018364201017
+        }
+      ],
+      "gap_pp": 0.5886906081617038
+    },
+    {
+      "channel": "Email",
+      "window_days": 7,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 304998,
+          "eligible": 281173,
+          "censored": 23825,
+          "repeats": 37797,
+          "rate_pct": 13.44261362221835
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 595319,
+          "eligible": 549063,
+          "censored": 46256,
+          "repeats": 67992,
+          "rate_pct": 12.383278421601892
+        }
+      ],
+      "gap_pp": 1.0593352006164576
+    },
+    {
+      "channel": "Email",
+      "window_days": 14,
+      "buckets": [
+        {
+          "cohort": "Fast (\u226424h)",
+          "total": 304998,
+          "eligible": 257541,
+          "censored": 47457,
+          "repeats": 42267,
+          "rate_pct": 16.411755798105933
+        },
+        {
+          "cohort": "Standard (>24h)",
+          "total": 595319,
+          "eligible": 502994,
+          "censored": 92325,
+          "repeats": 76456,
+          "rate_pct": 15.200181314290031
+        }
+      ],
+      "gap_pp": 1.2115744838159017
+    }
+  ],
+  "examples": [
+    {
+      "ticket_id": "SR-0000001",
+      "channel": "Chat",
+      "closure_hours": 8,
+      "close_day": 34,
+      "follow_up_days": 56,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000002",
+      "channel": "Phone",
+      "closure_hours": 76,
+      "close_day": 86,
+      "follow_up_days": 4,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000003",
+      "channel": "Chat",
+      "closure_hours": 1,
+      "close_day": 45,
+      "follow_up_days": 45,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000004",
+      "channel": "Phone",
+      "closure_hours": 50,
+      "close_day": 60,
+      "follow_up_days": 30,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000005",
+      "channel": "Phone",
+      "closure_hours": 37,
+      "close_day": 47,
+      "follow_up_days": 43,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000006",
+      "channel": "Chat",
+      "closure_hours": 7,
+      "close_day": 89,
+      "follow_up_days": 1,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000007",
+      "channel": "Chat",
+      "closure_hours": 9,
+      "close_day": 49,
+      "follow_up_days": 41,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000008",
+      "channel": "Phone",
+      "closure_hours": 18,
+      "close_day": 22,
+      "follow_up_days": 68,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000009",
+      "channel": "Email",
+      "closure_hours": 61,
+      "close_day": 10,
+      "follow_up_days": 80,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000010",
+      "channel": "Phone",
+      "closure_hours": 11,
+      "close_day": 89,
+      "follow_up_days": 1,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000011",
+      "channel": "Chat",
+      "closure_hours": 14,
+      "close_day": 73,
+      "follow_up_days": 17,
+      "observed_repeat_day": null
+    },
+    {
+      "ticket_id": "SR-0000012",
+      "channel": "Phone",
+      "closure_hours": 12,
+      "close_day": 78,
+      "follow_up_days": 12,
+      "observed_repeat_day": 4
+    }
+  ],
+  "verification": {
+    "rowwise_window_checks": 12288,
+    "scenarios": 12,
+    "checks": "counts, bounds, censoring monotonicity and independent reference"
+  }
+}

@@ -1,0 +1,1 @@
+Use DESIGN.md for this project. Treat all rows and outputs as synthetic. Run the documented generator and independent checks before changing results. Keep source/data permissions and accessibility intact.
